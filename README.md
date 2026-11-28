@@ -9,11 +9,11 @@
 |--------|-------|
 | **Date** | 2026-11-28 |
 | **Conditions** | Overcast ☁️ |
-| **Temperature** | 57.4°F (feels like 54.9°F) |
-| **High / Low** | 73.9°F / 55.0°F |
-| **Humidity** | 73% |
-| **Wind** | 5.1 mph |
-| **UV Index** | 2.65 |
+| **Temperature** | 71.6°F (feels like 72.7°F) |
+| **High / Low** | 74.5°F / 55.0°F |
+| **Humidity** | 61% |
+| **Wind** | 3.0 mph |
+| **UV Index** | 2.3 |
 | **Sunrise** | 2026-11-28T06:37 |
 | **Sunset** | 2026-11-28T16:44 |
 
