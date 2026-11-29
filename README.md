@@ -8,11 +8,11 @@
 | Metric | Value |
 |--------|-------|
 | **Date** | 2026-11-29 |
-| **Conditions** | Clear sky ☀️ |
-| **Temperature** | 72.5°F (feels like 71.6°F) |
-| **High / Low** | 74.2°F / 51.2°F |
-| **Humidity** | 46% |
-| **Wind** | 2.6 mph |
+| **Conditions** | Mainly clear 🌤️ |
+| **Temperature** | 69.9°F (feels like 68.2°F) |
+| **High / Low** | 73.6°F / 51.2°F |
+| **Humidity** | 58% |
+| **Wind** | 7.1 mph |
 | **UV Index** | 3.9 |
 | **Sunrise** | 2026-11-29T06:38 |
 | **Sunset** | 2026-11-29T16:43 |
