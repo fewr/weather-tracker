@@ -9,13 +9,13 @@
 |--------|-------|
 | **Date** | 2026-11-29 |
 | **Conditions** | Clear sky ☀️ |
-| **Temperature** | 61.4°F (feels like 59.3°F) |
-| **High / Low** | 73.6°F / 55.0°F |
-| **Humidity** | 53% |
-| **Wind** | 1.3 mph |
-| **UV Index** | 2.35 |
-| **Sunrise** | 2026-11-28T06:37 |
-| **Sunset** | 2026-11-28T16:44 |
+| **Temperature** | 72.5°F (feels like 71.6°F) |
+| **High / Low** | 74.2°F / 51.2°F |
+| **Humidity** | 46% |
+| **Wind** | 2.6 mph |
+| **UV Index** | 3.9 |
+| **Sunrise** | 2026-11-29T06:38 |
+| **Sunset** | 2026-11-29T16:43 |
 
 ## About This Project
 
