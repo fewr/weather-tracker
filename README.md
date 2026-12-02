@@ -8,11 +8,11 @@
 | Metric | Value |
 |--------|-------|
 | **Date** | 2026-12-02 |
-| **Conditions** | Overcast ☁️ |
-| **Temperature** | 55.3°F (feels like 55.6°F) |
-| **High / Low** | 64.9°F / 53.2°F |
-| **Humidity** | 96% |
-| **Wind** | 2.3 mph |
+| **Conditions** | Clear sky ☀️ |
+| **Temperature** | 61.8°F (feels like 57.7°F) |
+| **High / Low** | 64.9°F / 54.1°F |
+| **Humidity** | 67% |
+| **Wind** | 10.2 mph |
 | **UV Index** | 3.85 |
 | **Sunrise** | 2026-12-02T06:41 |
 | **Sunset** | 2026-12-02T16:43 |
