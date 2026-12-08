@@ -9,10 +9,10 @@
 |--------|-------|
 | **Date** | 2026-12-08 |
 | **Conditions** | Clear sky ☀️ |
-| **Temperature** | 52.5°F (feels like 45.9°F) |
-| **High / Low** | 74.1°F / 45.8°F |
-| **Humidity** | 24% |
-| **Wind** | 2.2 mph |
+| **Temperature** | 66.7°F (feels like 61.1°F) |
+| **High / Low** | 71.8°F / 45.0°F |
+| **Humidity** | 26% |
+| **Wind** | 4.7 mph |
 | **UV Index** | 3.65 |
 | **Sunrise** | 2026-12-08T06:46 |
 | **Sunset** | 2026-12-08T16:43 |
