@@ -9,13 +9,13 @@
 |--------|-------|
 | **Date** | 2026-12-12 |
 | **Conditions** | Clear sky ☀️ |
-| **Temperature** | 55.0°F (feels like 51.2°F) |
-| **High / Low** | 72.3°F / 49.4°F |
-| **Humidity** | 67% |
-| **Wind** | 5.5 mph |
-| **UV Index** | 3.65 |
-| **Sunrise** | 2026-12-11T06:48 |
-| **Sunset** | 2026-12-11T16:44 |
+| **Temperature** | 53.6°F (feels like 48.2°F) |
+| **High / Low** | 68.6°F / 50.8°F |
+| **Humidity** | 54% |
+| **Wind** | 5.8 mph |
+| **UV Index** | 3.55 |
+| **Sunrise** | 2026-12-12T06:49 |
+| **Sunset** | 2026-12-12T16:44 |
 
 ## About This Project
 
