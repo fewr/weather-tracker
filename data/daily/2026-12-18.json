@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-18T02:44:20.183427+00:00",
+  "timestamp": "2026-12-18T13:39:02.807560+00:00",
   "date": "2026-12-18",
   "city": "Los Angeles",
   "latitude": 34.05,
   "longitude": -118.24,
-  "temperature_f": 61.0,
-  "feels_like_f": 57.7,
-  "humidity_pct": 53,
-  "wind_speed_mph": 4.2,
+  "temperature_f": 51.2,
+  "feels_like_f": 43.0,
+  "humidity_pct": 27,
+  "wind_speed_mph": 6.5,
   "precipitation_in": 0.0,
   "weather_code": 0,
-  "high_f": 76.7,
-  "low_f": 48.0,
+  "high_f": 79.8,
+  "low_f": 50.4,
   "total_precip_in": 0.0,
   "uv_index_max": 3.6,
-  "sunrise": "2026-12-17T06:52",
-  "sunset": "2026-12-17T16:45"
+  "sunrise": "2026-12-18T06:53",
+  "sunset": "2026-12-18T16:46"
 }
