@@ -9,10 +9,10 @@
 |--------|-------|
 | **Date** | 2026-12-18 |
 | **Conditions** | Clear sky ☀️ |
-| **Temperature** | 51.2°F (feels like 43.0°F) |
-| **High / Low** | 79.8°F / 50.4°F |
-| **Humidity** | 27% |
-| **Wind** | 6.5 mph |
+| **Temperature** | 64.4°F (feels like 57.5°F) |
+| **High / Low** | 80.0°F / 49.6°F |
+| **Humidity** | 25% |
+| **Wind** | 5.8 mph |
 | **UV Index** | 3.6 |
 | **Sunrise** | 2026-12-18T06:53 |
 | **Sunset** | 2026-12-18T16:46 |
