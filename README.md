@@ -7,15 +7,15 @@
 
 | Metric | Value |
 |--------|-------|
-| **Date** | 2026-12-18 |
+| **Date** | 2026-12-19 |
 | **Conditions** | Clear sky ☀️ |
-| **Temperature** | 64.4°F (feels like 57.5°F) |
-| **High / Low** | 80.0°F / 49.6°F |
-| **Humidity** | 25% |
-| **Wind** | 5.8 mph |
-| **UV Index** | 3.6 |
-| **Sunrise** | 2026-12-18T06:53 |
-| **Sunset** | 2026-12-18T16:46 |
+| **Temperature** | 53.5°F (feels like 45.9°F) |
+| **High / Low** | 80.2°F / 53.0°F |
+| **Humidity** | 35% |
+| **Wind** | 7.1 mph |
+| **UV Index** | 3.65 |
+| **Sunrise** | 2026-12-19T06:53 |
+| **Sunset** | 2026-12-19T16:46 |
 
 ## About This Project
 
@@ -26,7 +26,7 @@ This project automatically collects daily weather data for Los Angeles using:
 - **GitHub Actions** for scheduled automation
 - **CSV + JSON** for data storage
 
-### Data collected: 262 days
+### Data collected: 263 days
 
 All data lives in the `data/` directory:
 - `data/daily/` — One JSON file per day
