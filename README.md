@@ -8,14 +8,14 @@
 | Metric | Value |
 |--------|-------|
 | **Date** | 2026-12-28 |
-| **Conditions** | Clear sky ☀️ |
-| **Temperature** | 59.0°F (feels like 55.5°F) |
-| **High / Low** | 74.5°F / 45.8°F |
-| **Humidity** | 60% |
-| **Wind** | 5.3 mph |
-| **UV Index** | 3.7 |
-| **Sunrise** | 2026-12-27T06:57 |
-| **Sunset** | 2026-12-27T16:51 |
+| **Conditions** | Overcast ☁️ |
+| **Temperature** | 61.0°F (feels like 55.0°F) |
+| **High / Low** | 69.9°F / 50.3°F |
+| **Humidity** | 31% |
+| **Wind** | 4.4 mph |
+| **UV Index** | 3.3 |
+| **Sunrise** | 2026-12-28T06:57 |
+| **Sunset** | 2026-12-28T16:51 |
 
 ## About This Project
 
