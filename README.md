@@ -9,10 +9,10 @@
 |--------|-------|
 | **Date** | 2026-12-29 |
 | **Conditions** | Overcast ☁️ |
-| **Temperature** | 60.3°F (feels like 58.4°F) |
+| **Temperature** | 58.3°F (feels like 57.2°F) |
 | **High / Low** | 72.2°F / 50.3°F |
-| **Humidity** | 72% |
-| **Wind** | 5.4 mph |
+| **Humidity** | 80% |
+| **Wind** | 4.3 mph |
 | **UV Index** | 3.25 |
 | **Sunrise** | 2026-12-28T06:57 |
 | **Sunset** | 2026-12-28T16:51 |
