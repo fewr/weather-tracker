@@ -8,11 +8,11 @@
 | Metric | Value |
 |--------|-------|
 | **Date** | 2026-12-31 |
-| **Conditions** | Moderate rain 🌧️ |
-| **Temperature** | 61.5°F (feels like 60.0°F) |
-| **High / Low** | 62.6°F / 59.4°F |
-| **Humidity** | 92% |
-| **Wind** | 10.9 mph |
+| **Conditions** | Partly cloudy ⛅ |
+| **Temperature** | 62.0°F (feels like 62.2°F) |
+| **High / Low** | 62.0°F / 57.5°F |
+| **Humidity** | 90% |
+| **Wind** | 6.7 mph |
 | **UV Index** | 1.3 |
 | **Sunrise** | 2026-12-31T06:58 |
 | **Sunset** | 2026-12-31T16:53 |
