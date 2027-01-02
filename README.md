@@ -8,11 +8,11 @@
 | Metric | Value |
 |--------|-------|
 | **Date** | 2027-01-02 |
-| **Conditions** | Partly cloudy ⛅ |
-| **Temperature** | 48.8°F (feels like 46.6°F) |
-| **High / Low** | 57.6°F / 44.0°F |
-| **Humidity** | 85% |
-| **Wind** | 2.0 mph |
+| **Conditions** | Clear sky ☀️ |
+| **Temperature** | 56.5°F (feels like 54.2°F) |
+| **High / Low** | 57.5°F / 43.9°F |
+| **Humidity** | 64% |
+| **Wind** | 2.1 mph |
 | **UV Index** | 3.55 |
 | **Sunrise** | 2027-01-02T06:58 |
 | **Sunset** | 2027-01-02T16:55 |
