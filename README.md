@@ -7,15 +7,15 @@
 
 | Metric | Value |
 |--------|-------|
-| **Date** | 2027-01-01 |
-| **Conditions** | Slight rain 🌧️ |
-| **Temperature** | 59.7°F (feels like 58.5°F) |
-| **High / Low** | 61.9°F / 51.9°F |
-| **Humidity** | 84% |
-| **Wind** | 6.4 mph |
-| **UV Index** | 0.8 |
-| **Sunrise** | 2027-01-01T06:58 |
-| **Sunset** | 2027-01-01T16:54 |
+| **Date** | 2027-01-02 |
+| **Conditions** | Partly cloudy ⛅ |
+| **Temperature** | 48.8°F (feels like 46.6°F) |
+| **High / Low** | 57.6°F / 44.0°F |
+| **Humidity** | 85% |
+| **Wind** | 2.0 mph |
+| **UV Index** | 3.55 |
+| **Sunrise** | 2027-01-02T06:58 |
+| **Sunset** | 2027-01-02T16:55 |
 
 ## About This Project
 
@@ -26,7 +26,7 @@ This project automatically collects daily weather data for Los Angeles using:
 - **GitHub Actions** for scheduled automation
 - **CSV + JSON** for data storage
 
-### Data collected: 276 days
+### Data collected: 277 days
 
 All data lives in the `data/` directory:
 - `data/daily/` — One JSON file per day
